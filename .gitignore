@@ -223,3 +223,40 @@ checkpoints/
 
 # Preserved failed-run data and model binaries
 interrupted_runs/
+
+# Local research records and report authoring assets (kept on disk).
+/tmp/
+/output/
+/notes/
+/experiments/
+/*.docx
+/report/*
+!/report/report.pdf
+
+# Publish only curated result tables and cross-dataset figures.
+/results/*
+!/results/analysis/
+!/results/comparisons/
+/results/comparisons/*
+!/results/comparisons/multiseed-42-43-44/
+/results/comparisons/multiseed-42-43-44/*
+!/results/comparisons/multiseed-42-43-44/mean_std.csv
+!/results/comparisons/multiseed-42-43-44/per_seed.csv
+/results/analysis/*
+!/results/analysis/cutmix-probability/
+!/results/analysis/cifar100_cutmix-probability/
+!/results/analysis/cross_dataset/
+/results/analysis/cutmix-probability/*
+!/results/analysis/cutmix-probability/mean_std.csv
+!/results/analysis/cutmix-probability/per_seed.csv
+!/results/analysis/cutmix-probability/paired_mean_std.csv
+!/results/analysis/cutmix-probability/paired_deltas.csv
+/results/analysis/cifar100_cutmix-probability/*
+!/results/analysis/cifar100_cutmix-probability/mean_std.csv
+!/results/analysis/cifar100_cutmix-probability/per_seed.csv
+!/results/analysis/cifar100_cutmix-probability/paired_mean_std.csv
+!/results/analysis/cifar100_cutmix-probability/paired_deltas.csv
+/results/analysis/cross_dataset/*
+!/results/analysis/cross_dataset/paired_effects.csv
+!/results/analysis/cross_dataset/paired_effects.png
+!/results/analysis/cross_dataset/noise_effects.png
